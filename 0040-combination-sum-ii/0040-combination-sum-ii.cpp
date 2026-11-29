@@ -8,6 +8,7 @@ public:
         }
         // Loop through candidate elements starting from the current index
         for(int i = idx; i < arr.size(); i++) {
+
             // Pruning 1 : If the element exceeds the remaining target , stop (simce array is sorted)
             if(arr[i] > tar) break;
 
