@@ -313,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Angshuman25/DSA__Journey/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0100-same-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Angshuman25/DSA__Journey/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0543-diameter-of-binary-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0572-subtree-of-another-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/Angshuman25/DSA__Journey/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
@@ -416,11 +417,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0100-same-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0100-same-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0572-subtree-of-another-tree) |
 ## String Matching
 |  |
@@ -430,4 +433,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0572-subtree-of-another-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Angshuman25/DSA__Journey/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
