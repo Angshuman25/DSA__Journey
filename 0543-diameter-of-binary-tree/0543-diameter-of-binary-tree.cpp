@@ -20,7 +20,7 @@ public:
         int leftht = height(root->left);
         int rightht = height(root->right);
 
-        ans = max(ans , leftht + rightht);
+        ans = max(ans , leftht + rightht);   // CurrDiam of root node
         return max(leftht , rightht) + 1;
     }
 
