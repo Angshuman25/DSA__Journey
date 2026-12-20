@@ -28,6 +28,9 @@ public:
 
     vector<string> binaryTreePaths(TreeNode* root) {
         vector<string> ans;
+
+        if(!root) return ans;
+        
         string path = to_string(root->val);
         allPaths(root , path , ans);
         return ans;
