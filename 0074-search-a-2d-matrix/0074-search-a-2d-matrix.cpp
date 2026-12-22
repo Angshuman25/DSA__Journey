@@ -17,6 +17,7 @@ public:
         }
         return false;
     }
+
     bool searchMatrix(vector<vector<int>>& mat, int target) { // O(logm)
         // bs on total number of rows
         int m = mat.size();
