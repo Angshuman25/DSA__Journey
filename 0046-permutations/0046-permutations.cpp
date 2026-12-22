@@ -16,6 +16,6 @@ public:
     vector<vector<int>> permute(vector<int>& nums) {
        vector<vector<int>> ans;
        getPerms(nums , 0 , ans);
-       return ans; 
+       return ans;
     }
 };
