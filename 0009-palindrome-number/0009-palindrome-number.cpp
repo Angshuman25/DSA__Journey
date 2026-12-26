@@ -13,6 +13,7 @@ public:
         }
         return revNum;
     }
+
     bool isPalindrome(int n) {
         if(n < 0) return false;
         int revNum = reverse(n);
