@@ -30,7 +30,7 @@ public:
         }
         prevOrder++;
 
-         if(root->right != NULL) {
+        if(root->right != NULL) {
             int rightAns = kthSmallest(root->right , k);   // Right
             if(rightAns != -1) {
                 return rightAns;
