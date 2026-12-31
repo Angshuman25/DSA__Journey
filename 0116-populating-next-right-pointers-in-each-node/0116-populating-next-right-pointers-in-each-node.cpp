@@ -19,7 +19,7 @@ public:
 class Solution {
 public:
     Node* connect(Node* root) {
-        if(root == NULL || root->left == NULL || root->right == NULL) {
+        if(root == NULL || root->left == NULL || root->right == NULL) {    // Base Case
             return root;
         }
 
